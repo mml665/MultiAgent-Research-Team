@@ -132,7 +132,7 @@ npm run dev
 
 | 配置项 | 默认值 | 说明 |
 |--------|--------|------|
-| model | qwen3.6-plus | LLM 模型名称 |
+| model | qwen3.7-plus | LLM 模型名称 |
 | temperature | 0 | 生成温度 (0-2) |
 | search_enabled | true | 是否启用网络搜索 |
 | tavily_topic | news | 搜索主题 (general/news) |
@@ -163,7 +163,7 @@ npm run dev
 # DashScope
 LLM_API_KEY=sk-xxx
 LLM_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
-LLM_MODEL=qwen3.6-plus
+LLM_MODEL=qwen3.7-plus
 
 # DeepSeek
 LLM_API_KEY=sk-xxx
